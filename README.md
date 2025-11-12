@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Soul Vedika
 
 **Soul Vedika** is a React Native mobile application that lets users explore, search, and purchase books across different categories.  
@@ -54,7 +53,3 @@ Clone this repository:
    [git clone https://github.com/208R1A0415/soulVedika.git]
    cd soulVedika
    npx react-native run-android
-=======
-# soulVedika_showcase
-Showcase of Soul Vedika mobile library app (React Native)
->>>>>>> a47b19eb7fa14a2ee217250c910684d8347621a8
